@@ -20,6 +20,7 @@ The lab demonstrates practical networking fundamentals relevant to IT support, n
 - Extended Access Control Lists (ACLs)
 
 ## Network Architecture
+![CamTech Enterprise Network Topology](Screenshots/09-Final-Network-Topology.png)
 
 The simulated enterprise consists of two departments, four employee workstations, one router, one managed switch, and a centralized DHCP/DNS server.
 
@@ -149,7 +150,23 @@ Confirmed that the workstation received the correct network configuration.
 
 ## Project Files
 
-The repository contains the Cisco Packet Tracer simulation and supporting screenshots documenting the implementation and verification process.
+[Download Cisco Packet Tracer Simulation](CamTech-Enterprise-Network.pkt)
+
+## Configuration and Verification Evidence
+
+| Screenshot | Description |
+|---|---|
+| [01 - LAN Connectivity](Screenshots/01-LAN-Connectivity.png) | Initial network connectivity testing |
+| [02 - VLAN Configuration](Screenshots/02-VLAN-Configuration.png) | Departmental VLAN assignments |
+| [03 - VLAN Isolation](Screenshots/03-VLAN-Isolation-Test.png) | Initial departmental isolation testing |
+| [04 - Trunk Configuration](Screenshots/04-Trunk-Configuration.png) | 802.1Q trunk verification |
+| [05 - Inter-VLAN Routing](Screenshots/05-Inter-VLAN-Routing.png) | Communication between departmental networks |
+| [06 - DHCP Verification](Screenshots/06-DHCP-Verification.png) | Dynamic IP address assignment |
+| [07 - DNS Verification](Screenshots/07-DNS-Verification.png) | Hostname resolution testing |
+| [08 - ACL Verification](Screenshots/08-ACL-Verification.png) | Network security and access restrictions |
+| [09 - Final Topology](Screenshots/09-Final-Network-Topology.png) | Completed enterprise network |
+
+
 
 ## Lessons Learned
 
